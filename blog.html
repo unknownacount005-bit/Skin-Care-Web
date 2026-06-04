@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LumiGlow Blog - Skincare Tips, Guides, and Beauty Wellness">
+    <title>Blog - LumiGlow Skincare</title>
+    <link rel="stylesheet" href="./Bootstrap/CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./CSS/task.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="./index.html">
+                <i class="fas fa-leaf"></i> LumiGlow
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./products.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="./blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, #2d6a4f 0%, #52b788 100%); padding: 60px 0; color: white;">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-3">Skincare & Wellness Blog</h1>
+            <p class="lead">Expert tips, guides, and insights for radiant skin</p>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Featured Post -->
+                <div class="col-lg-8 mb-4">
+                    <div class="featured-post rounded-4 overflow-hidden shadow-lg" style="animation: slideInUp 0.6s ease-out;">
+                        <div class="featured-image-placeholder" style="height: 300px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem; position: relative; overflow: hidden;">
+                            <i class="fas fa-book"></i>
+                            <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%); animation: shimmer 3s infinite;"></div>
+                        </div>
+                        <div class="p-5">
+                            <span class="badge bg-primary mb-2">Featured</span>
+                            <h2 class="mb-3">10 Essential Steps to Achieve Glowing Skin</h2>
+                            <p class="text-muted mb-3"><i class="fas fa-calendar"></i> May 8, 2024 | <i class="fas fa-user"></i> Dr. Sarah Johnson</p>
+                            <p class="lead">Discover the science-backed skincare routine that transforms your skin. From cleansing to moisturizing, learn the exact steps dermatologists recommend for optimal results.</p>
+                            <p>A proper skincare routine isn't just about applying products randomly. Each step serves a specific purpose in maintaining healthy, radiant skin...</p>
+                            <a href="#" class="btn btn-primary">Read Full Article →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <!-- Search -->
+                    <div class="mb-4 p-4 bg-light rounded-4" style="animation: slideInDown 0.6s ease-out;">
+                        <h5 class="mb-3">Search Blog</h5>
+                        <input type="text" class="form-control" id="blogSearch" placeholder="Search articles...">
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="mb-4 p-4 bg-light rounded-4" style="animation: slideInDown 0.6s ease-out 0.1s backwards;">
+                        <h5 class="mb-3">Categories</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-decoration-none">Skincare Tips <span class="badge bg-secondary float-end">12</span></a></li>
+                            <li><a href="#" class="text-decoration-none">Science & Research <span class="badge bg-secondary float-end">8</span></a></li>
+                            <li><a href="#" class="text-decoration-none">Ingredient Guides <span class="badge bg-secondary float-end">15</span></a></li>
+                            <li><a href="#" class="text-decoration-none">Wellness <span class="badge bg-secondary float-end">10</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Popular Posts -->
+                    <div class="mb-4 p-4 bg-light rounded-4" style="animation: slideInDown 0.6s ease-out 0.2s backwards;">
+                        <h5 class="mb-3">Popular Posts</h5>
+                        <div class="mb-3 pb-3 border-bottom">
+                            <h6 class="mb-1"><a href="#" class="text-decoration-none">Hyaluronic Acid 101</a></h6>
+                            <small class="text-muted">3.2K views</small>
+                        </div>
+                        <div class="mb-3 pb-3 border-bottom">
+                            <h6 class="mb-1"><a href="#" class="text-decoration-none">Natural Ingredients Guide</a></h6>
+                            <small class="text-muted">2.8K views</small>
+                        </div>
+                        <div>
+                            <h6 class="mb-1"><a href="#" class="text-decoration-none">Anti-Aging Secrets</a></h6>
+                            <small class="text-muted">2.5K views</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Posts Grid -->
+            <div class="row g-4 mt-5">
+                <!-- Post 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="blog-card rounded-4 h-100" style="animation: slideInUp 0.6s ease-out;">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-primary mb-2">Science</span>
+                            <h5>Hyaluronic Acid: The Hydration Hero</h5>
+                            <p class="text-muted small mb-3">Discover why hyaluronic acid is the most powerful hydration ingredient and how to use it correctly...</p>
+                            <p class="small text-muted"><i class="fas fa-calendar"></i> May 5, 2024</p>
+                            <a href="#" class="text-primary text-decoration-none">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="blog-card rounded-4 h-100" style="animation: slideInUp 0.6s ease-out 0.1s backwards;">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-success mb-2">Natural</span>
+                            <h5>Top 5 Natural Ingredients for Skin</h5>
+                            <p class="text-muted small mb-3">Explore nature's most powerful skincare ingredients and their amazing benefits for your skin...</p>
+                            <p class="small text-muted"><i class="fas fa-calendar"></i> May 3, 2024</p>
+                            <a href="#" class="text-primary text-decoration-none">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="blog-card rounded-4 h-100" style="animation: slideInUp 0.6s ease-out 0.2s backwards;">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-warning text-dark mb-2">Summer</span>
+                            <h5>Summer Skincare: UV Protection Essentials</h5>
+                            <p class="text-muted small mb-3">Protect your skin this summer with our complete guide to sun protection and UV-safe products...</p>
+                            <p class="small text-muted"><i class="fas fa-calendar"></i> May 1, 2024</p>
+                            <a href="#" class="text-primary text-decoration-none">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="blog-card rounded-4 h-100" style="animation: slideInUp 0.6s ease-out 0.3s backwards;">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-info mb-2">Wellness</span>
+                            <h5>Sleep & Skin: Why Rest Matters</h5>
+                            <p class="text-muted small mb-3">Learn how quality sleep impacts your skin's health and the nighttime routine for optimal recovery...</p>
+                            <p class="small text-muted"><i class="fas fa-calendar"></i> April 28, 2024</p>
+                            <a href="#" class="text-primary text-decoration-none">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="blog-card rounded-4 h-100" style="animation: slideInUp 0.6s ease-out 0.4s backwards;">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-danger mb-2">Health</span>
+                            <h5>Acne-Prone Skin: Complete Guide</h5>
+                            <p class="text-muted small mb-3">Understanding acne causes and effective treatment strategies for clear, confident skin...</p>
+                            <p class="small text-muted"><i class="fas fa-calendar"></i> April 25, 2024</p>
+                            <a href="#" class="text-primary text-decoration-none">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="blog-card rounded-4 h-100" style="animation: slideInUp 0.6s ease-out 0.5s backwards;">
+                        <div class="blog-image-placeholder" style="background: linear-gradient(135deg, #fcc5a0 0%, #d57eeb 100%);">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-secondary mb-2">Tutorial</span>
+                            <h5>Build Your Perfect Routine</h5>
+                            <p class="text-muted small mb-3">Step-by-step guide to creating a personalized skincare routine for your unique skin type...</p>
+                            <p class="small text-muted"><i class="fas fa-calendar"></i> April 22, 2024</p>
+                            <a href="#" class="text-primary text-decoration-none">Read More →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More -->
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-primary btn-lg">Load More Articles</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6 text-center">
+                    <h3 class="mb-2">Subscribe to Our Blog</h3>
+                    <p class="mb-4">Get skincare tips and wellness advice delivered to your inbox weekly</p>
+                    <form id="blogNewsletterForm" class="input-group">
+                        <input type="email" class="form-control form-control-lg" placeholder="Enter your email" required>
+                        <button class="btn btn-light btn-lg" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <h5 class="mb-3"><i class="fas fa-leaf"></i> LumiGlow</h5>
+                    <p class="small text-muted">Premium organic skincare for radiant, healthy skin.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <h6 class="mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="./products.html" class="text-muted text-decoration-none">Products</a></li>
+                        <li><a href="./services.html" class="text-muted text-decoration-none">Services</a></li>
+                        <li><a href="./about.html" class="text-muted text-decoration-none">About</a></li>
+                        <li><a href="./index.html#contact" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <h6 class="mb-3">Information</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-muted text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Terms of Service</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Shipping Info</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="mb-3">Payment Methods</h6>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa text-white me-2"></i>
+                        <i class="fab fa-cc-mastercard text-white me-2"></i>
+                        <i class="fab fa-cc-paypal text-white me-2"></i>
+                        <i class="fab fa-cc-amex text-white"></i>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center text-muted small">
+                <p>&copy; 2024 LumiGlow Skincare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./Bootstrap/JS/jquery.slim.min.js"></script>
+    <script src="./Bootstrap/JS/popper.min.js"></script>
+    <script src="./Bootstrap/JS/bootstrap.min.js"></script>
+    <script src="./JS/task.js"></script>
+    <script>
+        // Blog search functionality
+        document.getElementById('blogSearch').addEventListener('keyup', function() {
+            const search = this.value.toLowerCase();
+            const posts = document.querySelectorAll('.blog-card');
+            posts.forEach(post => {
+                if (post.textContent.toLowerCase().includes(search)) {
+                    post.style.display = '';
+                } else {
+                    post.style.display = 'none';
+                }
+            });
+        });
+
+        // Newsletter form
+        document.getElementById('blogNewsletterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const emailInput = this.querySelector('input[type="email"]');
+            const email = emailInput.value.trim();
+            
+            if (email && email.includes('@')) {
+                showNotification('Successfully subscribed to our blog!', 'success');
+                emailInput.value = '';
+            } else {
+                showNotification('Please enter a valid email', 'error');
+            }
+        });
+    </script>
+</body>
+</html>
